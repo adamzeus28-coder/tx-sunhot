@@ -1,0 +1,11 @@
+name = "tx-sunhot"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
+
+[vars]
+TX_BRAND = "sun.win"
+TX_CLIENT_ID = "sun.win"
+TX_PID = "5"
+TX_ORIGIN = "https://web.sunhot1.win"
+TX_CALLBACK = "https://web.sunhot1.win/callback.html"
