@@ -1904,7 +1904,7 @@ const SH_WORKER = {
         ok: true,
         so_ky: arr.length,
         tu_ky: arr[0] ? arr[0].phien : null,
-        den_ky: arr[arr.length - 1].phien : null,
+        den_ky: arr.length ? arr[arr.length - 1].phien : null,
         thong_ke: cnt,
         chan_le: chanle,
         ty_le: {
